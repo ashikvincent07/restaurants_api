@@ -1,0 +1,45 @@
+# api call for create restuarnt
+### 
+POST  http://127.0.0.1:8000/restaurants/
+Content-Type: application/json
+
+{
+    "name" : "KFC",
+    "location" : "Muringoor",
+    "category" : "non-veg",
+    "rating" : 5,
+    "type" : "dining",
+    "online_delievry" : "True"   
+}
+
+
+
+# api call for list restaurants
+###
+GET http://127.0.0.1:8000/restaurants/
+Accept: application/json
+
+
+
+# api call for retrieve restaurant
+###
+GET http://127.0.0.1:8000/restaurants/4/
+Accept: application/json
+
+
+# api call for update restaurant
+###
+PUT http://127.0.0.1:8000/restaurants/3/
+Content-Type: application/json
+
+{
+    "rating" : 1,
+    "online_delievry" : "False"   
+}
+
+
+
+# api call for delete restaurant
+###
+DELETE http://127.0.0.1:8000/restaurants/3/
+Content-Type: application/json
